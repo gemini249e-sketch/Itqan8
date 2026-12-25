@@ -1,0 +1,11 @@
+Itqan English — credits and licences (24 Dec 2026)
+- Animated emoji and 34 animated animals (celebrations, streaks, rewards, stage banners, question companions, dancers): Google Noto Emoji animations, https://googlefonts.github.io/noto-emoji-animation/ — licence CC BY 4.0 (attribution: Google). Used unchanged.
+- Animation player: lottie-web 5.13.0 (light build), Airbnb — MIT licence.
+- 3D pictures: Microsoft Fluent Emoji 3D (via @lobehub/fluent-emoji-3d) — MIT licence.
+- Sound effects: Mixkit (mixkit.co), Mixkit Sound Effects Free License — supplied by Max. Trimmed, faded and levelled for the app.
+- Piano, harp and xylophone samples: tonejs-instruments — MIT licence. Melodies (Jingle Bells, Ode to Joy and others) are public domain.
+- Voices: Kokoro-82M text-to-speech (Apache 2.0).
+- Full-body mascots, and the 3D confetti, fireworks and stars (fx3d.js), drawn in code for Itqan. Nothing from Duolingo is used.
+- 12 animated characters (doctor, nurse, chef, engineer, police officer, pilot, astronaut, farmer, boy, girl, male and female teachers): supplied by Max (Itqan), source file Itqan_All_Characters.html.
+- 7 animated 3D characters (teacher, student, guide, doctor, girl with headphones, photographer, farmer): supplied by Max (Itqan), source file Itqan_All_Characters.html v3. Side edges of four pictures softened for the app.
+
